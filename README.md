@@ -1,2 +1,0 @@
-# company-email-spam-detection
-
